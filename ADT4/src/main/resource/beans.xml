@@ -8,20 +8,25 @@
     <bean id="propietarioCasa" class="es.studium.ProyectoTema4.Persona">
         <property name="nombre" value="Pablo Gautier Gonzalez"/>
     </bean>
+    
+     <bean id="casa" class="es.studium.ProyectoTema4.Casa">
+        <property name="nombreCasa" value="Casa de Pablo"/>
+        <property name="propietario" ref="propietarioCasa"/>
+        <property name="habitaciones">
 
     <bean id="personaHabitacion1" class="es.studium.ProyectoTema4.Persona">
         <property name="nombre" value="Ana Gonzalez Luna"/>
     </bean>
-
-    <bean id="personaHabitacion2" class="es.studium.ProyectoTema4.Persona">
-        <property name="nombre" value="Carlos Segarra Vazquez"/>
-    </bean>
-
+    
     <bean id="habitacion1" class="es.studium.ProyectoTema4.Habitacion">
         <property name="nombreHabitacion" value="Dormitorio "/>
         <property name="pisoHabitacion" value="1"/>
         <property name="tieneVentana" value="true"/>
         <property name="persona" ref="personaHabitacion1"/>
+    </bean>
+
+    <bean id="personaHabitacion2" class="es.studium.ProyectoTema4.Persona">
+        <property name="nombre" value="Carlos Segarra Vazquez"/>
     </bean>
 
     <bean id="habitacion2" class="es.studium.ProyectoTema4.Habitacion">
@@ -31,10 +36,6 @@
         <property name="persona" ref="personaHabitacion2"/>
     </bean>
 
-    <bean id="casa" class="es.studium.ProyectoTema4.Casa">
-        <property name="nombreCasa" value="Casa de Pablo"/>
-        <property name="propietario" ref="propietarioCasa"/>
-        <property name="habitaciones">
             <list>
                 <ref bean="habitacion1"/>
                 <ref bean="habitacion2"/>
